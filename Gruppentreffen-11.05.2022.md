@@ -1,7 +1,8 @@
+Mittwoch 11.05.2022 Gruppentreffen
 
 Wir haben uns das Excel von den Goals nochmals angeschaut und das entsprechende Klassendiagramm. 
 
-Wir haben nocmal über die Kommunikation der Agents gesprochen (Goals, Tasks, etc, woher weiß ein Agent wer welche Tasks macht).
+Wir haben nochmal über die Kommunikation der Agents gesprochen (Goals, Tasks, etc, woher weiß ein Agent wer welche Tasks macht).
 
 Wir haben dir Rollen nochmals angeschaut (siehe Frage unten).
 
