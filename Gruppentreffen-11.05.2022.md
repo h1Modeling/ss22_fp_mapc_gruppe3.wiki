@@ -12,9 +12,9 @@ Was passiert wenn zwei Agenten sch verbinden ? (Testen)
 
 Wer mach was bis zum nächsten Treffen ( am 18.05.2022):
 
-Phil:Goalsstruktur fertig machen und Tasks zusammenstellen anfangen
+Phil: Goalsstruktur fertig machen und Tasks zusammenstellen anfangen
 
-Heinz:Debugger weiterarbeiten
+Heinz: Debugger weiterarbeiten
 
 Björn: Goals implementieren
 
