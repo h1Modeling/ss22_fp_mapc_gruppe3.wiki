@@ -21,4 +21,4 @@ Björn: Goals implementieren
 Melinda: Agent fertig machen (BdiAgentV2) und testen
 
 
-Bis am Samstag bitte in den Chat schreiben wann ihr an den ersten drei Turnierwochen könnt und ob wir das erste Tunier spielen sollen oder nicht.
+Bis am Samstag bitte in den Chat schreiben wann ihr an den ersten drei Turnierwochen könnt und ob wir das erste Turnier spielen sollen oder nicht.
