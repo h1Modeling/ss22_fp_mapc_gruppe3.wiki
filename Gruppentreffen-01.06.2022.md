@@ -6,7 +6,7 @@ Turnier Config:
 
 -letztes Turnier hatte zuviele Rollenzonen
 
-- Karte 60X60
+- Karte 60 X 60
 
 - 1 Block Tasks
 
@@ -17,7 +17,7 @@ Bis nächstes Treffen:
 
 Phil: komplexere Tasks, Strategie durchdenken implementieren
 
-Heinz: 
+Heinz: Bug Randfelder Pathfinding beheben, Testen
 
 Melinda: RemoveObstacle , 2Block Task, Testen
 
