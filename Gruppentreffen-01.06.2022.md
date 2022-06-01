@@ -12,6 +12,8 @@ Turnier Config:
 
 - 2 GoalZones
 
+- Rollen wechseln
+
 
 Bis nächstes Treffen:
 
