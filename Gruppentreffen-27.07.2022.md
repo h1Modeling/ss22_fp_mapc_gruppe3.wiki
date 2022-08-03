@@ -2,7 +2,7 @@ Mittwoch 27.07.2022 Gruppentreffen
 
 Bis nächste Woche:
 
-Heinz: Agent mit 2 Block Tasks weiter
+Heinz: Agent  weiter
 
 Phil: HinderEnemy Strategien weiter
 
